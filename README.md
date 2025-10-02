@@ -17,7 +17,18 @@ OverTheWire Bandit is a wargame designed to teach Linux command-line skills and 
 
 ## Progress
 
-*Level entries will be added here as you complete them*
+- **Level 0 → 1** — SSH + `cat readme` (learned: remote login & basic file read) — evidence: `evidence/level0-1.png`
+- **Level 1 → 2** — Special filename `-` trick: `cat ./-` (learned: stdin vs filename) — evidence: `evidence/level1-2.png`
+- **Level 2 → 3** — Used `ls -la` and `file` to locate readable file (learned: hidden files & file types) — evidence: `evidence/level2-3.png`
+- **Level 3 → 4** — Used `find` and `file` to inspect candidates, then `cat` the human-readable file — evidence: `evidence/level3-4.png`
+- **Level 4 → 5** — Searched `inhere/` for human-readable file of specific size using `find` + `file` (learned: handling weird filenames) — evidence: `evidence/level4-5.png`
+- **Level 5 → 6** — Inspected nested dirs in `inhere/` and used `file`/`cat` on the text file found — evidence: `evidence/level5-6.png`
+- **Level 6 → 7** — Used `find` to match file properties (size/ownership) and printed the matching file — evidence: `evidence/level6-7.png`
+- **Level 7 → 8** — Located file using ownership/group filters and `find` then `cat` to read contents — evidence: `evidence/level7-8.png`
+- **Level 8 → 9** — Used `find` to search by owner/group/size and then displayed the 33-byte file — evidence: `evidence/level8-9.png`
+- **Level 9 → 10** — Extracted printable strings from binary (`strings data.txt`) and grepped for `==` patterns — evidence: `evidence/level9-10.png`
+- **Level 10 → 11** — Cleaned and decoded Base64 (`tr -cd ... | base64 -d`) then inspected decoded output — evidence: `evidence/level10-11.png`
+- **Level 11 → 12** — (placeholder) Completed level — used relevant `file`/`strings`/`find` commands per hint — evidence: `evidence/level11-12.png`
 
 ## How to Use
 
